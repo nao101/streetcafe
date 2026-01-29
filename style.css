@@ -1,0 +1,230 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; 
+}
+
+
+ul, ol {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+body {
+    font-family: 'Poppins', Arial, sans-serif;
+    background-color: #F9E9D2; 
+    color: #2F2105; 
+    overflow-x: hidden; 
+}
+
+
+.container {
+    max-width: 1200px; 
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center; 
+}
+
+
+img {
+    max-width: 100%; 
+    height: auto;    
+    display: block;
+}
+
+
+nav {
+    padding: 20px 0;
+}
+
+nav .row {
+    justify-content: space-between;
+}
+
+.navLogo { width: 15%; }
+.navMenu { width: 55%; text-align: center; }
+
+.navMenu ul li {
+    display: inline-block;
+    padding: 0 20px;
+    font-weight: 500;
+}
+
+.navSearch { width: 30%; text-align: right; }
+
+.navSearch input {
+    width: 200px;
+    padding: 10px 15px;
+    border-radius: 25px;
+    border: 1px solid #ccc;
+    outline: none;
+}
+
+
+#hero {
+    padding: 60px 0;
+}
+
+.hero-text {
+    flex: 1; 
+    padding-right: 50px;
+}
+
+.hero-text h1 {
+    font-size: 52px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero-text h1 span {
+    color: #FF902B; 
+}
+
+
+.hero-image {
+    flex: 1; 
+    display: flex;
+    justify-content: center;
+    position: relative;
+}
+
+.hero-image img {
+    width: 100%;       
+    max-width: 450px;  
+    z-index: 2;
+}
+
+
+.hero-image::before {
+    content: "";
+    position: absolute;
+    width: 400px;
+    height: 400px;
+    background: #2F2105;
+    border-radius: 50%;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 1;
+    opacity: 0.9;
+}
+
+.hero-btns {
+    margin-top: 30px;
+}
+
+.btn-dark {
+    background: #2F2105;
+    color: #fff;
+    padding: 12px 28px;
+    border-radius: 30px;
+    margin-right: 15px;
+    display: inline-block;
+}
+
+.btn-link {
+    color: #FF902B;
+    font-weight: bold;
+}
+
+
+#popular {
+    padding: 60px 0;
+}
+
+
+#popular .row {
+    gap: 30px; 
+    justify-content: flex-start;
+}
+
+.card {
+    background: #fff;
+    width: 320px;      
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+}
+
+
+.card img {
+    width: 100%;      
+    height: 200px;     
+    object-fit: cover; 
+    border-radius: 15px;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+
+.price {
+    font-weight: bold;
+    color: #2F2105;
+}
+
+
+@media (max-width: 768px) {
+    
+    
+    #hero .row {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-text {
+        width: 100%;
+        padding-right: 0;
+        margin-bottom: 40px;
+    }
+
+    .hero-text h1 {
+        font-size: 36px; 
+    }
+
+    .hero-image {
+        width: 100%;
+    }
+
+    .hero-image::before {
+        width: 280px; 
+        height: 280px;
+    }
+
+    
+    .card-row {
+        justify-content: center;
+    }
+
+    .card {
+        width: 100%; 
+        max-width: 350px; 
+    }
+
+    /* 3. Adjust Navbar for Mobile */
+    nav .row {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .navMenu ul li {
+        padding: 0 10px;
+    }
+
+    .navSearch {
+        width: 100%;
+        text-align: center;
+    }
+}
